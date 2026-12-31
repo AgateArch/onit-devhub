@@ -4,6 +4,29 @@
 
 This repository holds documentation, setup guides, and issue tracking for Onit - DevHub. The application source code is not published here.
 
+<p align="center">
+  <img src="assets/images/onit-icon.png" alt="Onit - DevHub icon" width="96" height="96" />
+</p>
+
+## Demo
+
+[Watch the 23-second demo](assets/video/onit-reddit-demo.mp4) of the local inbox, or open the video file in this repository.
+
+![Onit - DevHub inbox with the desktop status widget](assets/images/onit-hero.png)
+
+## Screenshots
+
+![Inbox across connected providers](assets/images/onit-inbox.png)
+
+![All work view with search and filters](assets/images/onit-all-work.png)
+
+![Issue detail with comments](assets/images/onit-issue-detail.png)
+
+![Failed Jenkins build detail](assets/images/onit-build-detail.png)
+
+![Desktop status widget](assets/images/onit-widget.png)
+
+
 - Product page: https://agatearch.com/onit/
 - Local MCP reference: https://agatearch.com/onit/mcp/
 - Integrations: https://agatearch.com/onit/integrations/
