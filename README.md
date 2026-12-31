@@ -115,4 +115,4 @@ Bugs, feature requests, security reports, and support: info@agatearch.com
 
 ## About
 
-Onit - DevHub is published by [Agate Arch Technologies LLC](https://agatearch.com/), a software studio in Spokane, Washington. © Agate Arch Technologies LLC. All rights reserved. Jira, Azure DevOps, GitHub, GitLab, Bitbucket, and Jenkins are trademarks of their respective owners.
+Onit - DevHub is published by [Agate Arch Technologies LLC](https://agatearch.com/), a software studio. © Agate Arch Technologies LLC. All rights reserved. Jira, Azure DevOps, GitHub, GitLab, Bitbucket, and Jenkins are trademarks of their respective owners.
