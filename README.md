@@ -2,7 +2,7 @@
 
 **Onit - DevHub** is a desktop work hub for Windows and macOS. It brings Jira, Azure DevOps, GitHub, GitLab, Bitbucket, and Jenkins into one local inbox with tray alerts, and it can expose that inbox to AI coding tools through a built-in local MCP server.
 
-This repository holds documentation and setup guides for Onit - DevHub. The application source code is not published here. Development happens on GitLab, not on GitHub.
+This repository holds documentation and setup guides for Onit - DevHub. The application source code is not published here.
 
 <p align="center">
   <img src="assets/images/onit-icon.png" alt="Onit - DevHub icon" width="96" height="96" />
@@ -111,10 +111,7 @@ No. Onit - DevHub is a desktop work hub by Agate Arch Technologies LLC and is un
 
 ## Support and feedback
 
-GitHub issues are turned off for this repository. Please do not file bugs or feature requests here.
-
-- Development project: [gitlab.com/agatearch/onit](https://gitlab.com/agatearch/onit)
-- Bugs, feature requests, and private support: info@agatearch.com
+Bugs, feature requests, security reports, and support: info@agatearch.com
 
 ## About
 
